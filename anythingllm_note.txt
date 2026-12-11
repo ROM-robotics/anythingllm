@@ -1,0 +1,17 @@
+sudo apt update
+sudo apt install libfuse2
+sudo modprobe fuse
+
+cd ~/Desktop/Git/anythingllm
+
+chmod +x dl.sh installer.sh
+./dl.sh
+./installer.sh
+
+
+echo "alias anythingllm='env -u WAYLAND_DISPLAY XDG_SESSION_TYPE=x11 ~/AnythingLLMDesktop.AppImage --disable-gpu'" >> ~/.bashrc
+source ~/.bashrc
+
+
+
+anythingllm
